@@ -1,0 +1,10 @@
+{
+  "name": "lingostories",
+  "version": "1.0.0",
+  "description": "Short graded stories and grammar lessons for learning 12 languages, levels A1 to B1.",
+  "mcpServers": {
+    "lingostories": {
+      "httpUrl": "https://www.lingostories.app/mcp"
+    }
+  }
+}
