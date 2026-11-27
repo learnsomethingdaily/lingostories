@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lingostories": {
+      "type": "http",
+      "url": "https://www.lingostories.app/mcp"
+    }
+  }
+}
